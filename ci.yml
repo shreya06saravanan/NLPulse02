@@ -1,0 +1,18 @@
+# Builds the app exactly as a reviewer would and runs the end-to-end scenarios.
+name: build-and-test
+on: [push, pull_request]
+jobs:
+  test:
+    runs-on: ubuntu-latest
+    timeout-minutes: 15
+    steps:
+      - uses: actions/checkout@v4
+      - name: Check multilingual voice assets
+        run: python3 tests/voice_engine_checks.py
+      - run: docker compose up --build -d
+      - name: Wait for the app
+        run: timeout 120 sh -c 'until curl -fs http://localhost:3000/api/health; do sleep 3; done'
+      - run: python3 tests/e2e.py http://localhost:3000
+      - run: curl -fs http://localhost:3000 | grep -q NLPulse
+      - if: failure()
+        run: docker compose logs

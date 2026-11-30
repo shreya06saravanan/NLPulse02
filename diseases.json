@@ -1,0 +1,1191 @@
+[
+ {
+  "name": "Common cold",
+  "aliases": [
+   "cold",
+   "runny nose",
+   "जुकाम",
+   "ನೆಗಡಿ",
+   "జలుబు",
+   "சளி"
+  ],
+  "specialty": "General Medicine",
+  "signs": "Runny or blocked nose, sneezing, sore throat, mild fever",
+  "care": "Rest, warm fluids, hand washing, cover sneezes. Antibiotics do not help colds",
+  "help": "Breathing difficulty, high fever, or no improvement after 10 days"
+ },
+ {
+  "name": "Influenza",
+  "aliases": [
+   "flu",
+   "viral fever"
+  ],
+  "specialty": "General Medicine",
+  "signs": "Sudden fever, body ache, cough, tiredness",
+  "care": "Rest, fluids, stay home, yearly flu vaccine as advised",
+  "help": "Breathlessness, chest pain, confusion, or if elderly, pregnant or chronically ill"
+ },
+ {
+  "name": "COVID-19",
+  "aliases": [
+   "covid",
+   "corona"
+  ],
+  "specialty": "Pulmonology",
+  "signs": "Fever, cough, sore throat, tiredness, loss of smell",
+  "care": "Test if advised, rest, fluids, limit contact, stay vaccinated as advised",
+  "help": "Breathing difficulty, chest pain, confusion, low oxygen reading"
+ },
+ {
+  "name": "Dengue",
+  "aliases": [
+   "dengue fever",
+   "डेंगू",
+   "ಡೆಂಗ್ಯೂ",
+   "డెంగ్యూ",
+   "டெங்கு"
+  ],
+  "specialty": "General Medicine",
+  "signs": "High fever, severe headache, pain behind eyes, joint pain, rash",
+  "care": "Fluids and rest; prevent mosquito bites; empty standing water. Take no painkiller without medical advice",
+  "help": "Belly pain, repeated vomiting, bleeding, drowsiness, especially as fever falls"
+ },
+ {
+  "name": "Malaria",
+  "aliases": [
+   "मलेरिया",
+   "ಮಲೇರಿಯಾ",
+   "మలేరియా",
+   "மலேரியா"
+  ],
+  "specialty": "General Medicine",
+  "signs": "Fever with chills and sweating, headache, body ache",
+  "care": "Get a blood test promptly; sleep under nets; remove standing water",
+  "help": "Any fever in a malaria area needs testing; urgent if confusion or dark urine"
+ },
+ {
+  "name": "Chikungunya",
+  "aliases": [
+   "chikungunya fever"
+  ],
+  "specialty": "General Medicine",
+  "signs": "Fever, severe joint pain, rash",
+  "care": "Rest, fluids, mosquito protection",
+  "help": "Persistent high fever, bleeding, or joint pain limiting daily life"
+ },
+ {
+  "name": "Typhoid",
+  "aliases": [
+   "enteric fever",
+   "टाइफाइड",
+   "ಟೈಫಾಯಿಡ್",
+   "టైఫాయిడ్",
+   "டைபாய்டு"
+  ],
+  "specialty": "General Medicine",
+  "signs": "Gradual fever, weakness, stomach pain, constipation or diarrhoea",
+  "care": "Testing and a full course of doctor-prescribed treatment; safe water and food; vaccine",
+  "help": "Fever over 3 days, severe belly pain, blood in stool"
+ },
+ {
+  "name": "Tuberculosis",
+  "aliases": [
+   "tb",
+   "क्षय",
+   "ಕ್ಷಯ",
+   "క్షయ",
+   "காசநோய்"
+  ],
+  "specialty": "Pulmonology",
+  "signs": "Cough over 2 weeks, fever, night sweats, weight loss",
+  "care": "Free testing and treatment at government centres; finish the full course; cover cough",
+  "help": "Cough over 2 weeks or blood in sputum"
+ },
+ {
+  "name": "Pneumonia",
+  "aliases": [
+   "lung infection"
+  ],
+  "specialty": "Pulmonology",
+  "signs": "Fever, cough with phlegm, fast breathing, chest pain",
+  "care": "Needs medical assessment; rest, fluids; vaccines as advised",
+  "help": "Fast or difficult breathing, blue lips, drowsiness: urgent"
+ },
+ {
+  "name": "Asthma",
+  "aliases": [
+   "wheeze",
+   "दमा",
+   "ಅಸ್ತಮಾ",
+   "ఉబ్బసం",
+   "ஆஸ்துமா"
+  ],
+  "specialty": "Pulmonology",
+  "signs": "Wheeze, cough, chest tightness, breathlessness",
+  "care": "Follow your written action plan, keep prescribed inhaler, avoid smoke and triggers",
+  "help": "Cannot speak in sentences, reliever not working, blue lips: emergency"
+ },
+ {
+  "name": "COPD",
+  "aliases": [
+   "chronic bronchitis",
+   "emphysema"
+  ],
+  "specialty": "Pulmonology",
+  "signs": "Long-term cough, phlegm, breathlessness",
+  "care": "Stop smoking, avoid smoke from fuels, vaccines, breathing exercises, regular review",
+  "help": "Sudden worsening, confusion, blue lips"
+ },
+ {
+  "name": "Acute bronchitis",
+  "aliases": [
+   "bronchitis",
+   "chest cold"
+  ],
+  "specialty": "Pulmonology",
+  "signs": "Cough, phlegm, mild fever",
+  "care": "Rest, fluids, avoid smoke",
+  "help": "Cough over 3 weeks, blood, breathlessness"
+ },
+ {
+  "name": "Sinusitis",
+  "aliases": [
+   "sinus infection"
+  ],
+  "specialty": "ENT",
+  "signs": "Facial pain, blocked nose, thick discharge, headache",
+  "care": "Steam or saline rinse with clean water, fluids",
+  "help": "Swelling around eyes, high fever, symptoms over 10 days"
+ },
+ {
+  "name": "Tonsillitis",
+  "aliases": [
+   "throat infection"
+  ],
+  "specialty": "ENT",
+  "signs": "Sore throat, painful swallowing, fever, swollen glands",
+  "care": "Warm fluids, salt-water gargle, rest",
+  "help": "Drooling, cannot swallow, breathing difficulty"
+ },
+ {
+  "name": "Ear infection",
+  "aliases": [
+   "otitis",
+   "ear pain"
+  ],
+  "specialty": "ENT",
+  "signs": "Ear pain, fever, discharge, reduced hearing",
+  "care": "Keep ear dry; put nothing inside",
+  "help": "Discharge, swelling behind ear, symptoms over 2 days"
+ },
+ {
+  "name": "Allergic rhinitis",
+  "aliases": [
+   "hay fever",
+   "dust allergy"
+  ],
+  "specialty": "ENT",
+  "signs": "Sneezing, itchy nose and eyes, clear discharge",
+  "care": "Avoid dust and known triggers, wash bedding",
+  "help": "Disturbed sleep or wheezing"
+ },
+ {
+  "name": "Conjunctivitis",
+  "aliases": [
+   "pink eye",
+   "eye flu",
+   "आँख आना"
+  ],
+  "specialty": "General Medicine",
+  "signs": "Red, watery or sticky eyes",
+  "care": "Wash hands, do not share towels, avoid self-bought eye drops",
+  "help": "Eye pain, vision change, light sensitivity"
+ },
+ {
+  "name": "Cataract",
+  "aliases": [
+   "cloudy vision",
+   "मोतियाबिंद"
+  ],
+  "specialty": "General Medicine",
+  "signs": "Cloudy vision, glare, faded colours",
+  "care": "Eye check-up; surgery is the usual treatment",
+  "help": "Sudden vision loss or eye pain"
+ },
+ {
+  "name": "Glaucoma",
+  "aliases": [
+   "eye pressure"
+  ],
+  "specialty": "General Medicine",
+  "signs": "Often silent; side vision loss",
+  "care": "Regular eye tests, follow prescribed drops",
+  "help": "Sudden painful red eye with blurred vision: emergency"
+ },
+ {
+  "name": "Hypertension",
+  "aliases": [
+   "high blood pressure",
+   "bp",
+   "रक्तचाप",
+   "ರಕ್ತದೊತ್ತಡ",
+   "రక్తపోటు",
+   "ரத்த அழுத்தம்"
+  ],
+  "specialty": "Cardiology",
+  "signs": "Usually no symptoms",
+  "care": "Less salt, activity, healthy weight, no tobacco, take prescribed treatment daily",
+  "help": "Very high reading with chest pain, severe headache, weakness or vision change"
+ },
+ {
+  "name": "Low blood pressure",
+  "aliases": [
+   "hypotension"
+  ],
+  "specialty": "General Medicine",
+  "signs": "Dizziness, fainting, tiredness",
+  "care": "Rise slowly, stay hydrated",
+  "help": "Fainting, chest pain, confusion"
+ },
+ {
+  "name": "Coronary heart disease",
+  "aliases": [
+   "angina",
+   "heart disease",
+   "हृदय रोग"
+  ],
+  "specialty": "Cardiology",
+  "signs": "Chest pressure on exertion, breathlessness",
+  "care": "No tobacco, activity as advised, healthy diet, control sugar, pressure and cholesterol",
+  "help": "Chest pain at rest or lasting over a few minutes: call 108"
+ },
+ {
+  "name": "Heart attack",
+  "aliases": [
+   "myocardial infarction",
+   "दिल का दौरा",
+   "ಹೃದಯಾಘಾತ",
+   "గుండెపోటు",
+   "மாரடைப்பு"
+  ],
+  "specialty": "Cardiology",
+  "signs": "Crushing chest pain, spread to arm or jaw, sweating, breathlessness",
+  "care": "Call 108 immediately; sit and rest; do not drive yourself",
+  "help": "Always an emergency"
+ },
+ {
+  "name": "Heart failure",
+  "aliases": [
+   "weak heart"
+  ],
+  "specialty": "Cardiology",
+  "signs": "Breathlessness lying flat, swollen legs, tiredness",
+  "care": "Daily weight check, salt limit as advised, regular treatment",
+  "help": "Sudden weight gain or severe breathlessness"
+ },
+ {
+  "name": "Irregular heartbeat",
+  "aliases": [
+   "arrhythmia",
+   "palpitations"
+  ],
+  "specialty": "Cardiology",
+  "signs": "Fluttering, racing or skipped beats",
+  "care": "Limit caffeine and alcohol; get an ECG",
+  "help": "Fainting, chest pain, breathlessness"
+ },
+ {
+  "name": "High cholesterol",
+  "aliases": [
+   "cholesterol",
+   "lipids"
+  ],
+  "specialty": "Cardiology",
+  "signs": "No symptoms",
+  "care": "Fibre, less fried food, activity, periodic blood test",
+  "help": "Any chest pain"
+ },
+ {
+  "name": "Stroke",
+  "aliases": [
+   "paralysis",
+   "लकवा",
+   "ಪಾರ್ಶ್ವವಾಯು",
+   "పక్షవాతం",
+   "பக்கவாதம்"
+  ],
+  "specialty": "Neurology",
+  "signs": "Face droop, arm weakness, speech difficulty, sudden vision loss",
+  "care": "Note the time symptoms began and call 108",
+  "help": "Always an emergency, even if symptoms pass"
+ },
+ {
+  "name": "Migraine",
+  "aliases": [
+   "one side headache"
+  ],
+  "specialty": "Neurology",
+  "signs": "Throbbing headache, nausea, light sensitivity",
+  "care": "Regular sleep and meals, note triggers, rest in a dark room",
+  "help": "Sudden worst-ever headache, fever with stiff neck, weakness"
+ },
+ {
+  "name": "Tension headache",
+  "aliases": [
+   "stress headache"
+  ],
+  "specialty": "Neurology",
+  "signs": "Band-like pressure",
+  "care": "Rest, posture, hydration, stress control",
+  "help": "New pattern, daily headache, after head injury"
+ },
+ {
+  "name": "Epilepsy",
+  "aliases": [
+   "seizure",
+   "fits",
+   "मिर्गी",
+   "ಮೂರ್ಛೆ",
+   "మూర్ఛ",
+   "வலிப்பு"
+  ],
+  "specialty": "Neurology",
+  "signs": "Seizures, staring spells",
+  "care": "Take treatment daily. During a fit: protect the head, turn on side, put nothing in mouth",
+  "help": "First fit, fit over 5 minutes, injury, pregnancy"
+ },
+ {
+  "name": "Vertigo",
+  "aliases": [
+   "spinning dizziness"
+  ],
+  "specialty": "ENT",
+  "signs": "Spinning sensation, nausea",
+  "care": "Move slowly, avoid driving during attacks",
+  "help": "With weakness, speech change or severe headache"
+ },
+ {
+  "name": "Parkinson disease",
+  "aliases": [
+   "tremor",
+   "shaking"
+  ],
+  "specialty": "Neurology",
+  "signs": "Resting tremor, slowness, stiffness",
+  "care": "Neurologist follow-up, exercise, fall prevention",
+  "help": "Falls, swallowing difficulty"
+ },
+ {
+  "name": "Dementia",
+  "aliases": [
+   "memory loss",
+   "alzheimer"
+  ],
+  "specialty": "Neurology",
+  "signs": "Memory and judgement decline",
+  "care": "Routine, safety at home, caregiver support, check treatable causes",
+  "help": "Sudden confusion needs urgent care"
+ },
+ {
+  "name": "Neuropathy",
+  "aliases": [
+   "nerve pain",
+   "numb feet"
+  ],
+  "specialty": "Neurology",
+  "signs": "Numbness, burning, tingling",
+  "care": "Control sugar, check feet daily",
+  "help": "Foot wounds, weakness"
+ },
+ {
+  "name": "Meningitis",
+  "aliases": [
+   "brain fever"
+  ],
+  "specialty": "Neurology",
+  "signs": "Fever, stiff neck, headache, rash, drowsiness",
+  "care": "Emergency hospital care; vaccines prevent some types",
+  "help": "Always urgent"
+ },
+ {
+  "name": "Type 2 diabetes",
+  "aliases": [
+   "diabetes",
+   "sugar",
+   "मधुमेह",
+   "ಮಧುಮೇಹ",
+   "మధుమేహం",
+   "நீரிழிவு"
+  ],
+  "specialty": "General Medicine",
+  "signs": "Thirst, frequent urination, tiredness, slow healing; may be silent",
+  "care": "Balanced diet, activity, prescribed treatment, eye, kidney and foot checks",
+  "help": "Very high or low sugar, confusion, vomiting, foot ulcer"
+ },
+ {
+  "name": "Type 1 diabetes",
+  "aliases": [
+   "juvenile diabetes"
+  ],
+  "specialty": "General Medicine",
+  "signs": "Thirst, weight loss, tiredness",
+  "care": "Lifelong doctor-guided insulin and monitoring",
+  "help": "Vomiting, deep breathing, drowsiness: emergency"
+ },
+ {
+  "name": "Low blood sugar",
+  "aliases": [
+   "hypoglycaemia",
+   "sugar low"
+  ],
+  "specialty": "General Medicine",
+  "signs": "Sweating, shaking, hunger, confusion",
+  "care": "If awake and able to swallow, take a sugary drink, then food, and recheck",
+  "help": "Unconscious or not improving: call 108"
+ },
+ {
+  "name": "Hypothyroidism",
+  "aliases": [
+   "thyroid",
+   "थायरॉइड",
+   "ಥೈರಾಯ್ಡ್",
+   "థైరాయిడ్",
+   "தைராய்டு"
+  ],
+  "specialty": "General Medicine",
+  "signs": "Tiredness, weight gain, feeling cold, dry skin",
+  "care": "Blood test and daily treatment if prescribed",
+  "help": "Severe drowsiness, swelling"
+ },
+ {
+  "name": "Hyperthyroidism",
+  "aliases": [
+   "overactive thyroid"
+  ],
+  "specialty": "General Medicine",
+  "signs": "Weight loss, heat intolerance, tremor, fast pulse",
+  "care": "Doctor follow-up",
+  "help": "Chest pain, high fever, agitation"
+ },
+ {
+  "name": "Obesity",
+  "aliases": [
+   "overweight"
+  ],
+  "specialty": "General Medicine",
+  "signs": "High body weight, breathlessness, joint pain",
+  "care": "Gradual changes in diet and activity, sleep, professional support",
+  "help": "Breathing pauses at night, chest pain"
+ },
+ {
+  "name": "Anaemia",
+  "aliases": [
+   "low blood",
+   "खून की कमी",
+   "ರಕ್ತಹೀನತೆ",
+   "రక్తహీనత",
+   "ரத்தசோகை"
+  ],
+  "specialty": "General Medicine",
+  "signs": "Tiredness, pale skin, breathlessness",
+  "care": "Test for the cause; iron-rich foods with vitamin C",
+  "help": "Fainting, chest pain, black stool"
+ },
+ {
+  "name": "Vitamin D deficiency",
+  "aliases": [
+   "vitamin d"
+  ],
+  "specialty": "General Medicine",
+  "signs": "Bone pain, weakness",
+  "care": "Sensible sunlight, diet, test before supplements",
+  "help": "Fractures, severe weakness"
+ },
+ {
+  "name": "Vitamin B12 deficiency",
+  "aliases": [
+   "b12"
+  ],
+  "specialty": "General Medicine",
+  "signs": "Tiredness, tingling, memory trouble",
+  "care": "Blood test; diet or supplements as advised",
+  "help": "Walking difficulty"
+ },
+ {
+  "name": "Dehydration",
+  "aliases": [
+   "loss of water"
+  ],
+  "specialty": "General Medicine",
+  "signs": "Thirst, dark urine, dizziness",
+  "care": "Small frequent sips of water or ORS",
+  "help": "Confusion, no urine for 8 hours, drowsy child"
+ },
+ {
+  "name": "Heat stroke",
+  "aliases": [
+   "sunstroke",
+   "लू"
+  ],
+  "specialty": "General Medicine",
+  "signs": "Very hot body, confusion, collapse",
+  "care": "Call 108, move to shade, cool the body at once",
+  "help": "Always an emergency"
+ },
+ {
+  "name": "Gastroenteritis",
+  "aliases": [
+   "diarrhoea",
+   "loose motion",
+   "stomach infection",
+   "दस्त",
+   "ಭೇದಿ",
+   "విరేచనాలు",
+   "வயிற்றுப்போக்கு"
+  ],
+  "specialty": "Gastroenterology",
+  "signs": "Loose stools, vomiting, cramps",
+  "care": "ORS, light food, safe water, hand washing",
+  "help": "Blood in stool, little urine, over 2 days, infants and elderly sooner"
+ },
+ {
+  "name": "Food poisoning",
+  "aliases": [
+   "bad food"
+  ],
+  "specialty": "Gastroenterology",
+  "signs": "Vomiting, cramps, diarrhoea after eating",
+  "care": "Fluids and rest",
+  "help": "High fever, blood, severe dehydration"
+ },
+ {
+  "name": "Cholera",
+  "aliases": [
+   "rice water stool"
+  ],
+  "specialty": "Gastroenterology",
+  "signs": "Profuse watery stool, rapid dehydration",
+  "care": "Start ORS and go to hospital; safe water",
+  "help": "Always urgent"
+ },
+ {
+  "name": "Acidity and reflux",
+  "aliases": [
+   "gerd",
+   "heartburn",
+   "acidity"
+  ],
+  "specialty": "Gastroenterology",
+  "signs": "Burning chest or throat, sour taste",
+  "care": "Smaller meals, avoid late dinner, tobacco and trigger foods",
+  "help": "Difficulty swallowing, weight loss, black stool, chest pain with sweating"
+ },
+ {
+  "name": "Peptic ulcer",
+  "aliases": [
+   "stomach ulcer",
+   "gastritis"
+  ],
+  "specialty": "Gastroenterology",
+  "signs": "Burning upper belly pain",
+  "care": "Avoid painkillers unless advised, no tobacco or alcohol",
+  "help": "Vomiting blood, black stool, sudden severe pain"
+ },
+ {
+  "name": "Constipation",
+  "aliases": [
+   "hard stool",
+   "कब्ज"
+  ],
+  "specialty": "Gastroenterology",
+  "signs": "Infrequent hard stools",
+  "care": "Fibre, fluids, activity",
+  "help": "New change after 50, blood, weight loss"
+ },
+ {
+  "name": "Irritable bowel syndrome",
+  "aliases": [
+   "ibs"
+  ],
+  "specialty": "Gastroenterology",
+  "signs": "Cramps, bloating, changing bowel habit",
+  "care": "Food diary, stress care",
+  "help": "Blood, weight loss, night symptoms"
+ },
+ {
+  "name": "Appendicitis",
+  "aliases": [
+   "appendix pain"
+  ],
+  "specialty": "Gastroenterology",
+  "signs": "Pain moving to lower right belly, fever, vomiting",
+  "care": "Do not eat; go to hospital",
+  "help": "Always urgent"
+ },
+ {
+  "name": "Gallstones",
+  "aliases": [
+   "gall bladder"
+  ],
+  "specialty": "Gastroenterology",
+  "signs": "Upper right pain after fatty food",
+  "care": "Medical review",
+  "help": "Fever, jaundice, constant pain"
+ },
+ {
+  "name": "Jaundice",
+  "aliases": [
+   "yellow eyes",
+   "पीलिया",
+   "ಕಾಮಾಲೆ",
+   "కామెర్లు",
+   "காமாலை"
+  ],
+  "specialty": "Gastroenterology",
+  "signs": "Yellow eyes and skin, dark urine",
+  "care": "Testing for cause; avoid alcohol and unproven remedies",
+  "help": "Confusion, bleeding, high fever"
+ },
+ {
+  "name": "Hepatitis A and E",
+  "aliases": [
+   "water jaundice"
+  ],
+  "specialty": "Gastroenterology",
+  "signs": "Fever, nausea, jaundice",
+  "care": "Rest, safe water and food, hepatitis A vaccine",
+  "help": "Pregnancy, confusion, persistent vomiting"
+ },
+ {
+  "name": "Hepatitis B and C",
+  "aliases": [
+   "liver virus"
+  ],
+  "specialty": "Gastroenterology",
+  "signs": "Often silent; tiredness",
+  "care": "Test, hepatitis B vaccine, specialist treatment",
+  "help": "Jaundice, swelling of belly"
+ },
+ {
+  "name": "Fatty liver",
+  "aliases": [
+   "liver fat"
+  ],
+  "specialty": "Gastroenterology",
+  "signs": "Usually silent",
+  "care": "Weight control, activity, limit alcohol",
+  "help": "Jaundice, swelling"
+ },
+ {
+  "name": "Piles",
+  "aliases": [
+   "haemorrhoids",
+   "बवासीर"
+  ],
+  "specialty": "Gastroenterology",
+  "signs": "Bleeding or lumps at the anus, pain",
+  "care": "Fibre, fluids, avoid straining",
+  "help": "Heavy bleeding, change in bowel habit"
+ },
+ {
+  "name": "Intestinal worms",
+  "aliases": [
+   "worm infection"
+  ],
+  "specialty": "General Medicine",
+  "signs": "Itching, belly pain, weakness",
+  "care": "Hygiene, footwear, deworming as advised",
+  "help": "Severe pain, weight loss"
+ },
+ {
+  "name": "Urinary tract infection",
+  "aliases": [
+   "uti",
+   "burning urine"
+  ],
+  "specialty": "General Medicine",
+  "signs": "Burning, frequency, lower belly pain",
+  "care": "Fluids; urine test before antibiotics",
+  "help": "Fever, back pain, pregnancy, child"
+ },
+ {
+  "name": "Kidney stones",
+  "aliases": [
+   "renal stone",
+   "पथरी"
+  ],
+  "specialty": "General Medicine",
+  "signs": "Severe side pain, blood in urine",
+  "care": "Plenty of fluid unless restricted",
+  "help": "Fever, no urine, unbearable pain"
+ },
+ {
+  "name": "Chronic kidney disease",
+  "aliases": [
+   "kidney failure"
+  ],
+  "specialty": "General Medicine",
+  "signs": "Swelling, tiredness; often silent",
+  "care": "Control pressure and sugar, avoid unadvised painkillers",
+  "help": "Little urine, breathlessness, confusion"
+ },
+ {
+  "name": "Enlarged prostate",
+  "aliases": [
+   "prostate"
+  ],
+  "specialty": "General Medicine",
+  "signs": "Weak stream, night urination",
+  "care": "Medical review",
+  "help": "Cannot pass urine: urgent"
+ },
+ {
+  "name": "Menstrual cramps",
+  "aliases": [
+   "period pain"
+  ],
+  "specialty": "Gynaecology",
+  "signs": "Cramping during periods",
+  "care": "Warmth, activity, rest",
+  "help": "Very heavy bleeding or pain stopping daily life"
+ },
+ {
+  "name": "PCOS",
+  "aliases": [
+   "polycystic ovary",
+   "irregular periods"
+  ],
+  "specialty": "Gynaecology",
+  "signs": "Irregular periods, acne, excess hair",
+  "care": "Activity, healthy weight, gynaecologist review",
+  "help": "Very heavy or absent periods"
+ },
+ {
+  "name": "Pregnancy care",
+  "aliases": [
+   "pregnant",
+   "गर्भावस्था",
+   "ಗರ್ಭಧಾರಣೆ",
+   "గర్భం",
+   "கர்ப்பம்"
+  ],
+  "specialty": "Gynaecology",
+  "signs": "Missed period, nausea",
+  "care": "Antenatal visits, iron and folic acid as prescribed, no tobacco or alcohol",
+  "help": "Bleeding, severe headache, fits, reduced baby movement: call 108 or 102"
+ },
+ {
+  "name": "Menopause",
+  "aliases": [
+   "hot flushes"
+  ],
+  "specialty": "Gynaecology",
+  "signs": "Flushes, sleep and mood change",
+  "care": "Activity, calcium-rich food",
+  "help": "Bleeding after menopause"
+ },
+ {
+  "name": "Vaginal infection",
+  "aliases": [
+   "white discharge"
+  ],
+  "specialty": "Gynaecology",
+  "signs": "Discharge, itching, odour",
+  "care": "Gentle hygiene, cotton clothing",
+  "help": "Pain, fever, pregnancy"
+ },
+ {
+  "name": "Breast lump",
+  "aliases": [
+   "breast cancer"
+  ],
+  "specialty": "Gynaecology",
+  "signs": "Lump, skin or nipple change",
+  "care": "Know your breasts; screening as advised",
+  "help": "Any new lump needs prompt check"
+ },
+ {
+  "name": "Cervical cancer",
+  "aliases": [
+   "cervix"
+  ],
+  "specialty": "Gynaecology",
+  "signs": "Often silent; abnormal bleeding",
+  "care": "HPV vaccine and screening",
+  "help": "Bleeding between periods or after sex"
+ },
+ {
+  "name": "Osteoarthritis",
+  "aliases": [
+   "knee pain",
+   "joint wear",
+   "घुटने का दर्द",
+   "ಮೊಣಕಾಲು ನೋವು",
+   "మోకాలి నొప్పి",
+   "மூட்டு வலி"
+  ],
+  "specialty": "Orthopaedics",
+  "signs": "Joint pain, stiffness",
+  "care": "Strengthening exercise, weight control",
+  "help": "Hot swollen joint, cannot bear weight"
+ },
+ {
+  "name": "Rheumatoid arthritis",
+  "aliases": [
+   "joint swelling"
+  ],
+  "specialty": "Orthopaedics",
+  "signs": "Morning stiffness, swollen small joints",
+  "care": "Early specialist treatment, activity",
+  "help": "Fever, rapidly worsening joints"
+ },
+ {
+  "name": "Gout",
+  "aliases": [
+   "uric acid"
+  ],
+  "specialty": "Orthopaedics",
+  "signs": "Sudden painful swollen toe or joint",
+  "care": "Fluids, limit alcohol and red meat",
+  "help": "Fever, repeated attacks"
+ },
+ {
+  "name": "Back pain",
+  "aliases": [
+   "backache",
+   "कमर दर्द"
+  ],
+  "specialty": "Orthopaedics",
+  "signs": "Aching or stiff back",
+  "care": "Stay gently active, posture, safe lifting",
+  "help": "Leg weakness, loss of bladder control, after a fall, fever"
+ },
+ {
+  "name": "Neck pain",
+  "aliases": [
+   "cervical pain"
+  ],
+  "specialty": "Orthopaedics",
+  "signs": "Stiff painful neck",
+  "care": "Posture, breaks from screens, gentle movement",
+  "help": "Arm weakness, after injury, fever"
+ },
+ {
+  "name": "Sprain",
+  "aliases": [
+   "twisted ankle"
+  ],
+  "specialty": "Orthopaedics",
+  "signs": "Pain and swelling after twist",
+  "care": "Rest, ice wrapped in cloth, compression, raise",
+  "help": "Cannot walk, deformity"
+ },
+ {
+  "name": "Fracture",
+  "aliases": [
+   "broken bone"
+  ],
+  "specialty": "Orthopaedics",
+  "signs": "Severe pain, deformity, swelling",
+  "care": "Keep still, support the part, go to hospital",
+  "help": "Bone through skin or numbness: call 108"
+ },
+ {
+  "name": "Osteoporosis",
+  "aliases": [
+   "weak bones"
+  ],
+  "specialty": "Orthopaedics",
+  "signs": "Silent until fracture",
+  "care": "Calcium, vitamin D, weight-bearing exercise, fall prevention",
+  "help": "Fracture after minor fall"
+ },
+ {
+  "name": "Fungal skin infection",
+  "aliases": [
+   "ringworm",
+   "दाद"
+  ],
+  "specialty": "Dermatology",
+  "signs": "Itchy ring-shaped patches",
+  "care": "Keep dry, do not share clothes, avoid steroid creams from shops",
+  "help": "Spreading or not improving"
+ },
+ {
+  "name": "Scabies",
+  "aliases": [
+   "night itching"
+  ],
+  "specialty": "Dermatology",
+  "signs": "Intense night itch, small bumps",
+  "care": "Doctor treatment for whole household, wash linen",
+  "help": "Skin infection"
+ },
+ {
+  "name": "Eczema",
+  "aliases": [
+   "dermatitis"
+  ],
+  "specialty": "Dermatology",
+  "signs": "Dry itchy patches",
+  "care": "Moisturise, avoid irritants",
+  "help": "Oozing, fever"
+ },
+ {
+  "name": "Psoriasis",
+  "aliases": [
+   "scaly skin"
+  ],
+  "specialty": "Dermatology",
+  "signs": "Thick scaly plaques",
+  "care": "Moisturise, stress care, dermatologist",
+  "help": "Widespread redness, joint pain"
+ },
+ {
+  "name": "Acne",
+  "aliases": [
+   "pimples",
+   "मुंहासे"
+  ],
+  "specialty": "Dermatology",
+  "signs": "Pimples, blackheads",
+  "care": "Gentle washing, do not squeeze",
+  "help": "Painful cysts, scarring"
+ },
+ {
+  "name": "Urticaria",
+  "aliases": [
+   "hives",
+   "skin allergy"
+  ],
+  "specialty": "Dermatology",
+  "signs": "Raised itchy weals",
+  "care": "Note and avoid triggers",
+  "help": "Lip or throat swelling, breathing difficulty: call 108"
+ },
+ {
+  "name": "Severe allergic reaction",
+  "aliases": [
+   "anaphylaxis"
+  ],
+  "specialty": "General Medicine",
+  "signs": "Swelling, wheeze, collapse",
+  "care": "Call 108; use prescribed adrenaline pen if you have one",
+  "help": "Always an emergency"
+ },
+ {
+  "name": "Vitiligo",
+  "aliases": [
+   "white patches"
+  ],
+  "specialty": "Dermatology",
+  "signs": "Pale skin patches; not infectious",
+  "care": "Sun protection, dermatologist",
+  "help": "Rapid spread"
+ },
+ {
+  "name": "Chickenpox",
+  "aliases": [
+   "varicella",
+   "चेचक"
+  ],
+  "specialty": "General Medicine",
+  "signs": "Fever, itchy blisters",
+  "care": "Rest, fluids, avoid scratching, isolate, vaccine; avoid aspirin",
+  "help": "Pregnancy, breathing trouble, drowsiness"
+ },
+ {
+  "name": "Measles",
+  "aliases": [
+   "खसरा"
+  ],
+  "specialty": "Paediatrics",
+  "signs": "Fever, cough, red eyes, rash",
+  "care": "Isolation, fluids, vitamin A as advised, vaccine prevents it",
+  "help": "Fast breathing, fits, drowsiness"
+ },
+ {
+  "name": "Mumps",
+  "aliases": [
+   "swollen cheeks"
+  ],
+  "specialty": "Paediatrics",
+  "signs": "Swollen painful jaw glands",
+  "care": "Rest, soft food, vaccine",
+  "help": "Severe headache, testicle pain"
+ },
+ {
+  "name": "Hand foot mouth disease",
+  "aliases": [
+   "hfmd"
+  ],
+  "specialty": "Paediatrics",
+  "signs": "Mouth sores, rash on hands and feet",
+  "care": "Fluids, hygiene",
+  "help": "Child not drinking, high fever"
+ },
+ {
+  "name": "Fever in children",
+  "aliases": [
+   "child fever",
+   "baby fever"
+  ],
+  "specialty": "Paediatrics",
+  "signs": "Hot body, irritability",
+  "care": "Fluids, light clothing, watch closely",
+  "help": "Under 3 months, fits, breathing trouble, very sleepy"
+ },
+ {
+  "name": "Childhood diarrhoea",
+  "aliases": [
+   "baby loose motion"
+  ],
+  "specialty": "Paediatrics",
+  "signs": "Frequent watery stool",
+  "care": "ORS, continue breastfeeding, zinc as advised",
+  "help": "Sunken eyes, no tears, blood, not drinking"
+ },
+ {
+  "name": "Malnutrition",
+  "aliases": [
+   "poor growth"
+  ],
+  "specialty": "Paediatrics",
+  "signs": "Low weight, weakness",
+  "care": "Growth checks, balanced food, anganwadi support",
+  "help": "Swelling, not feeding"
+ },
+ {
+  "name": "Anxiety",
+  "aliases": [
+   "panic",
+   "चिंता",
+   "ಆತಂಕ",
+   "ఆందోళన",
+   "பதட்டம்"
+  ],
+  "specialty": "Psychiatry",
+  "signs": "Worry, racing heart, restlessness",
+  "care": "Slow breathing, activity, sleep, talk to someone; Tele-MANAS 14416",
+  "help": "Thoughts of self-harm: call 112 or 14416 now"
+ },
+ {
+  "name": "Depression",
+  "aliases": [
+   "low mood",
+   "sadness",
+   "उदासी"
+  ],
+  "specialty": "Psychiatry",
+  "signs": "Low mood, loss of interest, sleep change",
+  "care": "Reach out, routine, professional care; Tele-MANAS 14416",
+  "help": "Thoughts of self-harm: call 112 or 14416 now"
+ },
+ {
+  "name": "Insomnia",
+  "aliases": [
+   "sleeplessness",
+   "नींद"
+  ],
+  "specialty": "Psychiatry",
+  "signs": "Trouble falling or staying asleep",
+  "care": "Fixed wake time, no screens or caffeine late",
+  "help": "Over 3 weeks or affecting safety"
+ },
+ {
+  "name": "Tooth decay",
+  "aliases": [
+   "cavity",
+   "tooth pain",
+   "दांत दर्द"
+  ],
+  "specialty": "General Medicine",
+  "signs": "Toothache, sensitivity",
+  "care": "Brush twice daily, less sugar, dentist visit",
+  "help": "Face swelling, fever"
+ },
+ {
+  "name": "Gum disease",
+  "aliases": [
+   "bleeding gums"
+  ],
+  "specialty": "General Medicine",
+  "signs": "Red bleeding gums",
+  "care": "Gentle brushing, cleaning by dentist, no tobacco",
+  "help": "Loose teeth, pus"
+ },
+ {
+  "name": "Mouth ulcer",
+  "aliases": [
+   "canker sore"
+  ],
+  "specialty": "General Medicine",
+  "signs": "Painful small sores",
+  "care": "Salt-water rinse, soft food",
+  "help": "Ulcer over 2 weeks"
+ },
+ {
+  "name": "Burns",
+  "aliases": [
+   "burn injury",
+   "जलना"
+  ],
+  "specialty": "General Medicine",
+  "signs": "Red or blistered skin",
+  "care": "Cool under running water 20 minutes; no paste or ice",
+  "help": "Large, deep, face or hands, electrical: call 108"
+ },
+ {
+  "name": "Dog or animal bite",
+  "aliases": [
+   "rabies",
+   "कुत्ता काटा"
+  ],
+  "specialty": "General Medicine",
+  "signs": "Wound, scratch",
+  "care": "Wash with soap and water 15 minutes, go for rabies vaccine the same day",
+  "help": "Every bite needs same-day care"
+ },
+ {
+  "name": "Snake bite",
+  "aliases": [
+   "snakebite",
+   "साँप"
+  ],
+  "specialty": "General Medicine",
+  "signs": "Fang marks, pain, drooping eyes",
+  "care": "Call 108, keep still; no cutting, sucking or tight tie",
+  "help": "Always an emergency"
+ },
+ {
+  "name": "Leptospirosis",
+  "aliases": [
+   "flood fever"
+  ],
+  "specialty": "General Medicine",
+  "signs": "Fever, muscle pain, red eyes after floodwater",
+  "care": "Avoid floodwater, see a doctor early",
+  "help": "Jaundice, little urine"
+ },
+ {
+  "name": "HIV",
+  "aliases": [
+   "aids"
+  ],
+  "specialty": "General Medicine",
+  "signs": "May be silent for years",
+  "care": "Free confidential testing and lifelong treatment; safer sex",
+  "help": "Exposure: seek care within hours"
+ },
+ {
+  "name": "Cancer warning signs",
+  "aliases": [
+   "cancer",
+   "tumour"
+  ],
+  "specialty": "General Medicine",
+  "signs": "Unexplained lump, weight loss, bleeding, non-healing sore",
+  "care": "No tobacco, screening, healthy weight",
+  "help": "Any of these signs lasting over 2 weeks"
+ }
+]

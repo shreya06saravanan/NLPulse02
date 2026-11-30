@@ -1,0 +1,74 @@
+@import "tailwindcss";
+
+@theme {
+  --color-ink: #0e2a33;
+  --color-muted: #52676d;
+  --color-mist: #eef3f2;
+  --color-line: #d5e0de;
+  --color-teal: #0b6e69;
+  --color-teal-soft: #dcefec;
+  --color-marigold: #f5a623;
+  --color-marigold-soft: #fdf0d5;
+  --color-alert: #b9251f;
+  --color-alert-soft: #fbe7e5;
+  --font-sans: "Anek Latin", "Anek Devanagari", "Anek Kannada", "Anek Telugu", "Anek Tamil", system-ui, sans-serif;
+}
+
+@layer base {
+  html { -webkit-text-size-adjust: 100%; }
+  body { background: var(--color-mist); color: var(--color-ink); font-family: var(--font-sans); font-size: 1.0625rem; line-height: 1.5; }
+  h1 { font-size: 1.75rem; line-height: 1.2; font-weight: 680; font-stretch: 108%; }
+  h2 { font-size: 1.25rem; line-height: 1.3; font-weight: 650; }
+  h3 { font-weight: 620; }
+  button, a, select, input, textarea { touch-action: manipulation; }
+  button { cursor: pointer; }
+  button:disabled { cursor: not-allowed; opacity: .5; }
+  :focus-visible { outline: 3px solid var(--color-marigold); outline-offset: 2px; }
+}
+
+@layer components {
+  .btn { display: inline-flex; align-items: center; justify-content: center; gap: .5rem; min-height: 3rem; padding: .55rem 1.15rem; border-radius: 999px; font-weight: 600; background: var(--color-teal); color: #fff; }
+  .btn-quiet { background: transparent; color: var(--color-teal); box-shadow: inset 0 0 0 1.5px var(--color-teal); }
+  .btn-alert { background: var(--color-alert); }
+  .btn-sm { min-height: 2.5rem; padding: .3rem .9rem; font-size: .95rem; }
+  .field { width: 100%; min-height: 3rem; border: 1.5px solid var(--color-line); border-radius: .6rem; background: #fff; padding: .6rem .8rem; }
+  .field:focus { border-color: var(--color-teal); }
+  .panel { background: #fff; border-radius: 1rem; padding: 1.1rem; }
+  .rows > * + * { border-top: 1px solid var(--color-line); }
+  .chip { display: inline-flex; align-items: center; min-height: 2.5rem; white-space: nowrap; border-radius: 999px; border: 1.5px solid var(--color-line); background: #fff; padding: .2rem .95rem; font-size: .95rem; }
+  .chip[aria-pressed="true"] { background: var(--color-ink); border-color: var(--color-ink); color: #fff; }
+}
+
+/* The one moving element: the pulse line becomes voice bars while the microphone is open. */
+.wave i { display: inline-block; width: 4px; height: 8px; margin: 0 2px; border-radius: 4px; background: currentColor; }
+.wave.on i { animation: speak .9s ease-in-out infinite; }
+.wave i:nth-child(2n) { animation-delay: .15s; }
+.wave i:nth-child(3n) { animation-delay: .35s; }
+@keyframes speak { 50% { height: 34px; } }
+@media (prefers-reduced-motion: reduce) { .wave.on i { animation: none; height: 22px; } }
+
+@media print {
+  body { background: #fff; }
+  nav, header, aside, .no-print { display: none !important; }
+  main { padding: 0 !important; margin: 0 !important; }
+}
+
+.buddy .body { transform-origin: 60px 100px; animation: breathe 3.2s ease-in-out infinite; }
+.buddy .eyes { transform-origin: 60px 66px; animation: blink 4.5s infinite; }
+.buddy .ring { opacity: 0; transform-origin: 60px 62px; }
+.buddy.listening .ring { animation: ripple 1.3s ease-out infinite; }
+.buddy.speaking .mouth { transform-origin: 60px 83px; animation: talk .45s ease-in-out infinite; }
+.buddy.happy .body { animation: hop .8s ease-in-out 3; }
+@keyframes breathe { 50% { transform: scale(1.04, .97); } }
+@keyframes blink { 0%, 92%, 100% { transform: scaleY(1); } 95% { transform: scaleY(.1); } }
+@keyframes ripple { from { opacity: 1; transform: scale(.75); } to { opacity: 0; transform: scale(1.12); } }
+@keyframes talk { 50% { transform: scaleY(1.8); } }
+@keyframes hop { 40% { transform: translateY(-14px); } }
+.celebrate { position: fixed; inset: 0; pointer-events: none; z-index: 70; overflow: hidden; }
+.celebrate span { position: absolute; bottom: -40px; font-size: 28px; animation: rise 2.4s ease-out forwards; }
+@keyframes rise { to { transform: translateY(-85vh) rotate(25deg); opacity: 0; } }
+main > * { animation: arrive .25s ease-out; }
+@keyframes arrive { from { opacity: .3; transform: translateY(6px); } }
+html.large-text { font-size: 115%; }
+.voice-number { position: fixed; z-index: 80; min-width: 1.6rem; height: 1.6rem; border-radius: 999px; background: var(--color-ink); color: #fff; border: 2px solid var(--color-marigold); display: grid; place-items: center; font-size: .85rem; font-weight: 700; pointer-events: none; }
+@media (prefers-reduced-motion: reduce) { .buddy *, .celebrate span, main > * { animation: none !important; } .celebrate { display: none; } }
